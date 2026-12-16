@@ -25,7 +25,7 @@ i build things end-to-end and i ship them to actual servers, not just localhost.
 ---
 
 ```bash
-~/stack
+~/tech
 ```
 
 `node.js` `express` `react` `next.js` `typescript` `javascript`  
